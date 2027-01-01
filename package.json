@@ -26,5 +26,14 @@
   "devDependencies": {
     "@types/react": "~19.1.10",
     "typescript": "~5.9.2"
+  },
+  "overrides": {
+    "ws@6": "6.2.9",
+    "ws@7": "7.5.16",
+    "ws@8": "8.23.4",
+    "node-forge": "1.5.0",
+    "js-yaml@3": "3.15.3",
+    "js-yaml@4": "4.3.3",
+    "tar": "8.0.2"
   }
 }
